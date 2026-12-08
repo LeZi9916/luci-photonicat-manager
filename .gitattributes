@@ -1,0 +1,7 @@
+# 仓库里的脚本与 JS 都直接跑在 OpenWrt 上，换行统一成 LF。
+* text=auto eol=lf
+
+# 打包产物与截图是二进制，不做换行处理。
+*.png binary
+*.ipk binary
+*.apk binary

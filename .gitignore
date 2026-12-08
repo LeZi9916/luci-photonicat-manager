@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.scratch/
+
+# 打包产物与真机截图不入库，只留在本地。
+dist/
+docs/shots/

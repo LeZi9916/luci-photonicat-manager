@@ -1,0 +1,50 @@
+{
+	"luci-app-photonicat-manager": {
+		"description": "Grant access to the Photonicat power management daemon",
+		"read": {
+			"ubus": {
+				"pcat": [
+					"pmu_status",
+					"pmu_fw_version_get",
+					"schedule_power_event_get",
+					"charger_on_auto_start_get",
+					"cpu_scheduler_status_get",
+					"cpu_scheduler_config_get",
+					"cpu_thermal_config_get"
+				],
+				"luci": [ "setInitAction" ]
+			},
+			"uci": [ "pcat-netled" ],
+			"file": {
+				"/tmp/run/pcat-netled.json": [ "read" ]
+			}
+		},
+		"write": {
+			"ubus": {
+				"pcat": [
+					"schedule_power_event_set",
+					"charger_on_auto_start_set",
+					"net_status_led_set",
+					"cpu_scheduler_config_set",
+					"cpu_thermal_config_set",
+					"cpu_scheduler_enable_set"
+				]
+			},
+			"uci": [ "pcat-netled" ]
+		}
+	},
+
+	"luci-app-photonicat-manager-status": {
+		"description": "Grant read access to the Photonicat device panel on the status overview page",
+		"read": {
+			"ubus": {
+				"pcat": [
+					"pmu_status",
+					"pmu_fw_version_get",
+					"schedule_power_event_get",
+					"charger_on_auto_start_get"
+				]
+			}
+		}
+	}
+}

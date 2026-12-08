@@ -1,0 +1,33 @@
+# Configuration of the connectivity driven network status LED.
+#
+# The pattern is pushed to the PMU only when the connectivity state changes.
+# Leave "enabled" at 0 to keep the LED under manual control.
+
+config settings 'settings'
+	option enabled '0'
+
+	# How connectivity is determined:
+	#   route      a default route exists (cheapest, no traffic)
+	#   ping       the host below answers ICMP (most accurate)
+	#   interface  the netifd interface below reports up
+	option mode 'ping'
+
+	# Used by mode 'ping'.
+	option host '223.5.5.5'
+
+	# Used by mode 'interface'.
+	option interface 'wan'
+
+	# Seconds between two connectivity checks.
+	option interval '10'
+
+	# Pattern while connected: on time, off time, repetitions.
+	# 1000/0/0 is solid on, 0/0/0 turns the LED off.
+	option up_on '1000'
+	option up_off '0'
+	option up_repeat '0'
+
+	# Pattern while disconnected. 0/0/0 turns the LED off.
+	option down_on '0'
+	option down_off '0'
+	option down_repeat '0'

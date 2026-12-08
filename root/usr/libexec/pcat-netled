@@ -1,0 +1,159 @@
+#!/bin/sh
+#
+# pcat-netled - drive the PMU network status LED from connectivity state.
+#
+# The PMU executes the blink pattern on its own, so this watcher only has to
+# push a new pattern when the connectivity state changes. The pattern survives
+# a pcat-manager restart; it is reset by a PMU power cycle, which coincides
+# with a host reboot, at which point this service starts again.
+#
+# Configuration is read once at start-up from /etc/config/pcat-netled.
+#
+# The current state is published in $STATE_FILE so that the LuCI page can
+# show whether the watcher is alive and what it decided. It is rewritten on
+# every tick, so a stale timestamp means the watcher is gone. The file lives
+# in /tmp/run rather than /var/run because rpcd re-checks file ACLs against
+# the realpath() of the path, and /var/run is a symlink to /tmp/run.
+
+CONFIG=pcat-netled
+SECTION=settings
+STATE_FILE=/tmp/run/pcat-netled.json
+
+get_opt() {
+	local value
+
+	value=$(uci -q get "$CONFIG.$SECTION.$1")
+
+	[ -n "$value" ] && echo "$value"
+}
+
+# to_uint <value> <fallback>
+# Every numeric option ends up unquoted in the ubus payload and in the JSON
+# state file, so anything that is not a plain number has to be replaced.
+to_uint() {
+	case "$1" in
+	''|*[!0-9]*) echo "$2" ;;
+	*) echo "$1" ;;
+	esac
+}
+
+# strip_json <value>
+# The only free form values in the state file are the ping host and the
+# interface name; drop the characters that would break the JSON string.
+strip_json() {
+	printf '%s' "$1" | tr -d '"\\'
+}
+
+# send_pattern <on_time> <off_time> <repeat>
+# Returns non-zero when the daemon could not be reached, so that the caller
+# retries on the next tick instead of recording the state as applied.
+send_pattern() {
+	ubus call pcat net_status_led_set \
+		"{\"on_time\":$1,\"off_time\":$2,\"repeat\":$3}" >/dev/null 2>&1
+}
+
+is_connected() {
+	case "$MODE" in
+	route)
+		ip -4 route show default 2>/dev/null | grep -q '^default'
+		;;
+	ping)
+		ping -c 1 -W 2 "$HOST" >/dev/null 2>&1
+		;;
+	interface)
+		[ "$(ubus call "network.interface.$IFACE" status 2>/dev/null |
+			jsonfilter -e '@.up' 2>/dev/null)" = "true" ]
+		;;
+	*)
+		return 1
+		;;
+	esac
+}
+
+# write_state <state> <on_time> <off_time> <repeat> <applied>
+# <applied> is 1 once the daemon accepted the pattern of <state>; while it is
+# 0 the watcher keeps retrying and the page shows the pattern as pending.
+write_state() {
+	local tmp="$STATE_FILE.$$"
+
+	cat > "$tmp" <<EOF
+{
+	"state": "$1",
+	"mode": "$MODE",
+	"target": "$TARGET",
+	"interval": $INTERVAL,
+	"applied": $5,
+	"on_time": $2,
+	"off_time": $3,
+	"repeat": $4,
+	"checked": $(date +%s),
+	"pid": $$
+}
+EOF
+
+	# A rename keeps the page from ever reading a half written file.
+	mv -f "$tmp" "$STATE_FILE" 2>/dev/null || rm -f "$tmp"
+}
+
+MODE=$(get_opt mode);           MODE=${MODE:-ping}
+HOST=$(get_opt host);           HOST=${HOST:-223.5.5.5}
+IFACE=$(get_opt interface);     IFACE=${IFACE:-wan}
+INTERVAL=$(to_uint "$(get_opt interval)" 10)
+
+UP_ON=$(to_uint "$(get_opt up_on)" 1000)
+UP_OFF=$(to_uint "$(get_opt up_off)" 0)
+UP_REP=$(to_uint "$(get_opt up_repeat)" 0)
+
+DOWN_ON=$(to_uint "$(get_opt down_on)" 0)
+DOWN_OFF=$(to_uint "$(get_opt down_off)" 0)
+DOWN_REP=$(to_uint "$(get_opt down_repeat)" 0)
+
+# A zero interval would turn the loop into a busy wait.
+[ "$INTERVAL" -ge 1 ] || INTERVAL=1
+[ "$INTERVAL" -le 3600 ] || INTERVAL=3600
+
+case "$MODE" in
+ping)      TARGET=$(strip_json "$HOST") ;;
+interface) TARGET=$(strip_json "$IFACE") ;;
+*)         TARGET="" ;;
+esac
+
+# Announce that the watcher is up before the first check, so that the page
+# can tell "not running" from "running, first check pending".
+write_state "unknown" "$UP_ON" "$UP_OFF" "$UP_REP" 0
+
+last=""
+
+while true; do
+	if is_connected; then
+		state=up
+	else
+		state=down
+	fi
+
+	if [ "$state" != "$last" ]; then
+		if [ "$state" = "up" ]; then
+			send_pattern "$UP_ON" "$UP_OFF" "$UP_REP"
+		else
+			send_pattern "$DOWN_ON" "$DOWN_OFF" "$DOWN_REP"
+		fi
+		rc=$?
+
+		# Only record the state once the daemon accepted the pattern, so a
+		# daemon that is still starting up is retried on the next tick.
+		if [ "$rc" -eq 0 ]; then
+			last="$state"
+			logger -t pcat-netled "connectivity is $state, LED pattern updated"
+		fi
+	fi
+
+	# Refreshed on every tick: the timestamp is the heartbeat the page uses
+	# to tell a quiet watcher from a dead one.
+	if [ "$state" = "up" ]; then
+		write_state "$state" "$UP_ON" "$UP_OFF" "$UP_REP" "$([ "$state" = "$last" ] && echo 1 || echo 0)"
+	else
+		write_state "$state" "$DOWN_ON" "$DOWN_OFF" "$DOWN_REP" "$([ "$state" = "$last" ] && echo 1 || echo 0)"
+	fi
+
+	sleep "$INTERVAL"
+done

@@ -1,0 +1,13 @@
+{
+	"admin/status/photonicat": {
+		"title": "Device Management",
+		"order": 90,
+		"action": {
+			"type": "view",
+			"path": "photonicat/manager"
+		},
+		"depends": {
+			"acl": [ "luci-app-photonicat-manager" ]
+		}
+	}
+}

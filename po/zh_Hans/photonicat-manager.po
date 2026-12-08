@@ -1,0 +1,873 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Device"
+msgstr "设备"
+
+msgid "Device Management"
+msgstr "设备管理"
+
+msgid "Overview"
+msgstr "概览"
+
+msgid "Power Schedule"
+msgstr "定时开关机"
+
+msgid "Charger Auto Start"
+msgstr "充电自启"
+
+msgid "Network LED"
+msgstr "网络指示灯"
+
+msgid "Battery Voltage"
+msgstr "电池电压"
+
+msgid "Battery Percentage"
+msgstr "电池可用百分比"
+
+msgid "Charger Voltage"
+msgstr "充电器电压"
+
+msgid "Power Source"
+msgstr "供电来源"
+
+msgid "Battery"
+msgstr "电池"
+
+msgid "Charger"
+msgstr "充电器"
+
+msgid "Board Temperature"
+msgstr "主板温度"
+
+msgid "PMU Firmware Version"
+msgstr "PMU 固件版本"
+
+msgid "Next Scheduled Event"
+msgstr "下一个定时事件"
+
+msgid "Configured Events"
+msgstr "已配置事件"
+
+msgid "Remaining time"
+msgstr "剩余时间"
+
+msgid "Power on when a charger is connected"
+msgstr "接入充电器时自动开机"
+
+msgid "Shutdown timeout (seconds)"
+msgstr "关机超时（秒）"
+
+msgid "After this many seconds without a charger the device shuts down again. Only used while the option above is enabled."
+msgstr "断开充电器这么多秒后设备会再次关机。仅在上方选项开启时生效。"
+
+msgid "enabled, shutdown after %s"
+msgstr "已启用，%s 后关机"
+
+msgid "disabled"
+msgstr "已禁用"
+
+msgid "enabled"
+msgstr "已启用"
+
+msgid "unknown"
+msgstr "未知"
+
+msgid "none"
+msgstr "无"
+
+msgid "expired"
+msgstr "已过期"
+
+msgid "Scheduled Shutdowns"
+msgstr "定时关机"
+
+msgid "Scheduled Power-ons"
+msgstr "定时开机"
+
+msgid "Power on"
+msgstr "开机"
+
+msgid "Shut down"
+msgstr "关机"
+
+msgid "power on"
+msgstr "开机"
+
+msgid "shut down"
+msgstr "关机"
+
+msgid "Action"
+msgstr "动作"
+
+msgid "Time"
+msgstr "时间"
+
+msgid "Repeat"
+msgstr "重复"
+
+msgid "State"
+msgstr "状态"
+
+msgid "Weekdays"
+msgstr "星期"
+
+msgid "Enabled"
+msgstr "启用"
+
+msgid "Year / Month / Day / Hour / Minute"
+msgstr "年 / 月 / 日 / 时 / 分"
+
+msgid "Once"
+msgstr "仅一次"
+
+msgid "Yearly"
+msgstr "每年"
+
+msgid "Monthly"
+msgstr "每月"
+
+msgid "Weekly"
+msgstr "每周"
+
+msgid "Daily"
+msgstr "每天"
+
+msgid "Hourly"
+msgstr "每小时"
+
+msgid "Monday"
+msgstr "周一"
+
+msgid "Tuesday"
+msgstr "周二"
+
+msgid "Wednesday"
+msgstr "周三"
+
+msgid "Thursday"
+msgstr "周四"
+
+msgid "Friday"
+msgstr "周五"
+
+msgid "Saturday"
+msgstr "周六"
+
+msgid "Sunday"
+msgstr "周日"
+
+msgid "once, on the configured date"
+msgstr "仅一次，按设定的日期"
+
+msgid "yearly, on the configured day"
+msgstr "每年，按设定的日期"
+
+msgid "monthly, on the configured day"
+msgstr "每月，按设定的日期"
+
+msgid "weekly, on the selected weekdays"
+msgstr "每周，按所选星期"
+
+msgid "daily, at the configured time"
+msgstr "每天，按设定的时间"
+
+msgid "every hour, at the configured minute"
+msgstr "每小时，按设定的分钟"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "At most %d events of this kind are kept by the daemon."
+msgstr "守护进程最多保留 %d 条此类事件。"
+
+msgid "No power events are configured."
+msgstr "尚未配置任何定时事件。"
+
+msgid "The power schedule was saved."
+msgstr "定时开关机已保存。"
+
+msgid "Failed to save the power schedule."
+msgstr "保存定时开关机失败。"
+
+msgid "The date %04d-%02d-%02d %02d:%02d does not exist. Correct it before saving."
+msgstr "日期 %04d-%02d-%02d %02d:%02d 不存在，请修正后再保存。"
+
+msgid "The charger auto start settings were saved."
+msgstr "充电自启设置已保存。"
+
+msgid "Failed to save the charger auto start settings."
+msgstr "保存充电自启设置失败。"
+
+msgid "The LED pattern was sent to the PMU."
+msgstr "指示灯闪烁模式已发送给 PMU。"
+
+msgid "Failed to send the LED pattern."
+msgstr "发送指示灯闪烁模式失败。"
+
+msgid "On time"
+msgstr "点亮时长"
+
+msgid "Off time"
+msgstr "熄灭时长"
+
+msgid "Repetitions"
+msgstr "重复次数"
+
+msgid "PMU time units; the unit is defined by the PMU firmware."
+msgstr "PMU 时间单位，具体单位由 PMU 固件定义。"
+
+msgid "Zero repeats the pattern forever."
+msgstr "为 0 表示一直重复。"
+
+msgid "Presets"
+msgstr "预设"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "Solid on"
+msgstr "常亮"
+
+msgid "Slow blink"
+msgstr "慢闪"
+
+msgid "Fast blink"
+msgstr "快闪"
+
+msgid "Blink three times"
+msgstr "闪烁三次"
+
+msgid "LED Mode"
+msgstr "指示灯模式"
+
+msgid "Manual Pattern"
+msgstr "手动图案"
+
+msgid "Follow Network Connectivity"
+msgstr "跟随网络连通性"
+
+msgid "The two modes are exclusive: saving in one mode turns the other off."
+msgstr "两种模式互斥：在其中一种模式下保存会关闭另一种。"
+
+msgid "The pattern is sent to the PMU once and then kept until it is changed again or the PMU resets."
+msgstr "图案只发送给 PMU 一次，之后一直保持，直到再次修改或 PMU 复位。"
+
+msgid "Preview"
+msgstr "预览"
+
+msgid "The preview assumes one PMU time unit is one millisecond; the real speed is defined by the PMU firmware."
+msgstr "预览按 1 个 PMU 时间单位等于 1 毫秒估算，实际快慢由 PMU 固件决定。"
+
+msgid "LED stays on"
+msgstr "指示灯常亮"
+
+msgid "LED stays off"
+msgstr "指示灯熄灭"
+
+msgid "Blinks endlessly"
+msgstr "持续闪烁"
+
+msgid "Blinks %d times"
+msgstr "闪烁 %d 次"
+
+msgid "(preview shows the first %d)"
+msgstr "（预览只显示前 %d 次）"
+
+msgid "Watcher Status"
+msgstr "后台服务状态"
+
+msgid "Connectivity"
+msgstr "连通性"
+
+msgid "Checked by"
+msgstr "判定方式"
+
+msgid "Last heartbeat"
+msgstr "最近心跳"
+
+msgid "LED pattern"
+msgstr "指示灯图案"
+
+msgid "Connected"
+msgstr "已连通"
+
+msgid "Disconnected"
+msgstr "未连通"
+
+msgid "Waiting for the first check"
+msgstr "等待首次检测"
+
+msgid "Not running"
+msgstr "未运行"
+
+msgid "%d seconds ago"
+msgstr "%d 秒前"
+
+msgid "Pattern applied"
+msgstr "图案已生效"
+
+msgid "Pattern pending"
+msgstr "图案待生效"
+
+msgid "The watcher has not reported for %d seconds."
+msgstr "后台服务已 %d 秒没有上报。"
+
+msgid "The connectivity watcher is not running, or this session may not read its state. Log in again after an upgrade."
+msgstr "连通性监控服务未运行，或当前会话无权读取其状态。升级后请重新登录。"
+
+msgid "Detection"
+msgstr "检测方式"
+
+msgid "Save & Apply"
+msgstr "保存并应用"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "On time, off time and repetitions must be whole numbers between 0 and %d."
+msgstr "点亮时长、熄灭时长和重复次数必须是 0 到 %d 之间的整数。"
+
+msgid "The check interval must be between %d and %d seconds."
+msgstr "检测间隔必须在 %d 到 %d 秒之间。"
+
+msgid "Enter the host to ping."
+msgstr "请填写要 ping 的目标主机。"
+
+msgid "Enter the name of the interface to watch."
+msgstr "请填写要监控的接口名称。"
+
+msgid "Failed to apply the manual pattern: %s"
+msgstr "应用手动图案失败：%s"
+
+msgid "Live status reported by the PMU."
+msgstr "PMU 上报的实时状态。"
+
+msgid "Scheduled power-on and shutdown events."
+msgstr "定时开机与关机事件。"
+
+msgid "Power on when a charger is connected and shut down again after a timeout."
+msgstr "接入充电器时自动开机，并在超时后再次关机。"
+
+msgid "Blink pattern of the network status LED."
+msgstr "网络状态指示灯的闪烁模式。"
+
+msgid "Times are evaluated in the local time zone of the device and stored in UTC by the daemon. A shutdown is handled by the daemon itself, a power-on is forwarded to the PMU, which can power the device up again while it is off."
+msgstr "时间按设备本地时区判断，由守护进程以 UTC 存储。关机由守护进程自身处理，开机则转发给 PMU，设备在关机状态下仍可被定时唤醒。"
+
+msgid "A background service checks the connectivity and switches the LED when the state changes. This keeps working while no browser is open."
+msgstr "后台服务会定期检测网络连通性，并在状态变化时切换指示灯。浏览器关闭后依然生效。"
+
+msgid "Detect connectivity by"
+msgstr "连通性判定方式"
+
+msgid "Reachable host (ping)"
+msgstr "目标主机可达（ping）"
+
+msgid "Default route present"
+msgstr "存在默认路由"
+
+msgid "Interface is up"
+msgstr "接口处于 up 状态"
+
+msgid "Host to ping"
+msgstr "ping 目标主机"
+
+msgid "Interface"
+msgstr "接口"
+
+msgid "Name of the netifd interface, for example wan or wwan."
+msgstr "netifd 接口名，例如 wan 或 wwan。"
+
+msgid "Check interval (seconds)"
+msgstr "检测间隔（秒）"
+
+msgid "LED while connected"
+msgstr "已连通时的指示灯"
+
+msgid "LED while disconnected"
+msgstr "未连通时的指示灯"
+
+msgid "The connectivity mode was saved and the watcher restarted."
+msgstr "连通性模式已保存，监控服务已重启。"
+
+msgid "Failed to save the connectivity mode: %s"
+msgstr "保存连通性模式失败：%s"
+
+msgid "The pcat daemon did not answer. Check that pcat-manager is running and that the ubus object \"pcat\" exists."
+msgstr "pcat 守护进程未应答。请检查 pcat-manager 是否正在运行，以及 ubus 对象“pcat”是否存在。"
+
+msgid "Loading…"
+msgstr "加载中…"
+
+msgid "CPU Scheduler"
+msgstr "CPU 调度"
+
+msgid "Temperature Management"
+msgstr "温度管理"
+
+msgid "Device Capabilities"
+msgstr "设备能力"
+
+msgid "Governor"
+msgstr "调速器"
+
+msgid "Temperature"
+msgstr "温度"
+
+msgid "Present CPUs"
+msgstr "已存在的 CPU"
+
+msgid "Skip inefficient frequencies"
+msgstr "跳过低效频率"
+
+msgid "Hysteresis (°C)"
+msgstr "回差（°C）"
+
+msgid "Temperature (°C)"
+msgstr "温度（°C）"
+
+msgid "yes"
+msgstr "是"
+
+msgid "no"
+msgstr "否"
+
+msgid "%s: a curve may have at most %d points."
+msgstr "%s：一条曲线最多 %d 个点。"
+
+msgid "%s: every temperature and limit must be a whole number."
+msgstr "%s：温度与上限值都必须是整数。"
+
+msgid "%s: temperatures must be between 0 and 120 °C."
+msgstr "%s：温度必须在 0 到 120 °C 之间。"
+
+msgid "%s: temperatures must be strictly increasing."
+msgstr "%s：温度必须严格递增。"
+
+msgid "%s: the limit of a point must not be higher than the limit of the previous point."
+msgstr "%s：一个点的上限值不得高于上一个点的上限值。"
+
+msgid "A curve may have at most %d points."
+msgstr "一条曲线最多 %d 个点。"
+
+msgid "Allow CPU0 to go offline"
+msgstr "允许 CPU0 下线"
+
+msgid "An empty curve does not limit the number of online cores."
+msgstr "留空表示不限制在线核心数。"
+
+msgid "Available frequencies"
+msgstr "可用频率"
+
+msgid "Available governors"
+msgstr "可用调速器"
+
+msgid "Available policies"
+msgstr "可用策略"
+
+msgid "Available zone types"
+msgstr "可用温度区域类型"
+
+msgid "CPU %d"
+msgstr "CPU %d"
+
+msgid "Can change governor"
+msgstr "可更改调速器"
+
+msgid "Can hotplug cores"
+msgstr "可热插拔核心"
+
+msgid "Can set speed"
+msgstr "可写入定速"
+
+msgid "Can write trip temperatures"
+msgstr "可写入温度阈值"
+
+msgid "Core limit (cores)"
+msgstr "核心上限（核心数）"
+
+msgid "Core switch cooldown (ms)"
+msgstr "核心切换冷却（ms）"
+
+msgid "Current Thermal State"
+msgstr "当前温度状态"
+
+msgid "Current frequency"
+msgstr "当前频率"
+
+msgid "Daemon managed CPU frequency, core hotplugging and live scheduling status."
+msgstr "由守护进程管理的 CPU 频率、核心热插拔与实时调度状态。"
+
+msgid "Device frequency range"
+msgstr "设备频率范围"
+
+msgid "Disabled"
+msgstr "已禁用"
+
+msgid "Down-hold time (ms)"
+msgstr "降档保持时间（ms）"
+
+msgid "Each point maps a temperature to the highest frequency the daemon may use at or above it."
+msgstr "每个点把一个温度映射为守护进程在该温度及以上可用的最高频率。"
+
+msgid "Each point maps a temperature to the highest number of online cores the daemon may use at or above it."
+msgstr "每个点把一个温度映射为守护进程在该温度及以上可用的最多在线核心数。"
+
+msgid "Emergency state"
+msgstr "紧急状态"
+
+msgid "Emergency threshold (°C)"
+msgstr "紧急阈值（°C）"
+
+msgid "Enable the daemon temperature curves"
+msgstr "启用守护进程温度曲线"
+
+msgid "Enabling the CPU scheduler switches the governor to userspace, may take cores offline and raises the kernel passive temperature threshold. A watchdog restores the previous settings if the daemon crashes. Continue?"
+msgstr "启用 CPU 调度器会切换到 userspace 调速器、可能将核心下线，并提高内核被动温度阈值。守护进程崩溃时看门狗会恢复原有设置。是否继续？"
+
+msgid "Enter at least one thermal zone."
+msgstr "请至少填写一个温度区域。"
+
+msgid "Format frequencyHz:microvolts;… Leave empty to read the table from the device."
+msgstr "格式为 frequencyHz:microvolts;… 留空表示从设备读取。"
+
+msgid "Frequency limit (kHz)"
+msgstr "频率上限（kHz）"
+
+msgid "Frequency limits"
+msgstr "频率上下限"
+
+msgid "Idle utilization (%)"
+msgstr "空闲利用率（%）"
+
+msgid "Kernel critical trip (°C)"
+msgstr "内核 critical 阈值（°C）"
+
+msgid "Kernel passive threshold"
+msgstr "内核被动阈值"
+
+msgid "Kernel passive threshold (°C)"
+msgstr "内核被动阈值（°C）"
+
+msgid "Kernel temperature handling"
+msgstr "内核温度处理"
+
+msgid "Last decision"
+msgstr "最近决策"
+
+msgid "Last error"
+msgstr "最近错误"
+
+msgid "Let the daemon manage CPU scaling"
+msgstr "由守护进程管理 CPU 调速"
+
+msgid "Live Status"
+msgstr "实时状态"
+
+msgid "Load smoothing factor (ewmaAlpha)"
+msgstr "负载平滑系数（ewmaAlpha）"
+
+msgid "Maximum frequency (kHz)"
+msgstr "最高频率（kHz）"
+
+msgid "Maximum frequency on battery (kHz)"
+msgstr "电池供电时最高频率（kHz）"
+
+msgid "Maximum online cores"
+msgstr "最多在线核心"
+
+msgid "Measured / predicted work rate"
+msgstr "实测 / 预测工作速率"
+
+msgid "Minimum frequency (kHz)"
+msgstr "最低频率（kHz）"
+
+msgid "Minimum online cores"
+msgstr "最少在线核心"
+
+msgid "Must be at least 5 percentage points below the target utilization."
+msgstr "必须比目标利用率低至少 5 个百分点。"
+
+msgid "Must stay below the critical trip temperature of the kernel."
+msgstr "必须低于内核的 critical 阈值温度。"
+
+msgid "Never take more cores offline than this."
+msgstr "下线的核心数不会超过此值。"
+
+msgid "OPP voltage table"
+msgstr "OPP 电压表"
+
+msgid "Online cores"
+msgstr "在线核心"
+
+msgid "Only the lowest frequency, the efficiency sweet spot and the highest frequency are used."
+msgstr "只使用最低频率、能效拐点与最高频率。"
+
+msgid "Other Parameters"
+msgstr "其它参数"
+
+msgid "Per-core utilization"
+msgstr "各核心利用率"
+
+msgid "Prediction horizon (ms)"
+msgstr "预测视野（ms）"
+
+msgid "Raise lifts the kernel passive threshold so that the daemon decides when to throttle; Keep leaves the kernel in charge."
+msgstr "Raise 会提高内核被动阈值，由守护进程决定何时降频；Keep 则仍由内核负责节流。"
+
+msgid "Sampling interval (ms)"
+msgstr "采样间隔（ms）"
+
+msgid "Scheduler Takeover"
+msgstr "调度器接管"
+
+msgid "Scheduler state"
+msgstr "调度器状态"
+
+msgid "Scheduling Parameters"
+msgstr "调度参数"
+
+msgid "Semicolon separated zone names, for example cpu-thermal;ddr-thermal. At least one zone is required."
+msgstr "以分号分隔的区域名称，例如 cpu-thermal;ddr-thermal。至少需要一个区域。"
+
+msgid "Spike threshold (percentage points)"
+msgstr "突增阈值（百分点）"
+
+msgid "Sweet spot frequency"
+msgstr "能效拐点频率"
+
+msgid "Target frequency"
+msgstr "目标频率"
+
+msgid "Target online cores"
+msgstr "目标在线核心数"
+
+msgid "Target utilization (%)"
+msgstr "目标利用率（%）"
+
+msgid "Temperature curves and thresholds applied by the daemon."
+msgstr "守护进程应用的温度曲线与阈值。"
+
+msgid "Temperature → Core Limit"
+msgstr "温度 → 核心上限"
+
+msgid "Temperature → Frequency Limit"
+msgstr "温度 → 频率上限"
+
+msgid "The core switch cooldown must be a whole number of milliseconds."
+msgstr "核心切换冷却必须是整数毫秒。"
+
+msgid "The core switch cooldown must be between 0 and 60000 ms."
+msgstr "核心切换冷却必须在 0 到 60000 ms 之间。"
+
+msgid "The daemon applies the temperature curves now."
+msgstr "守护进程已开始应用温度曲线。"
+
+msgid "The daemon refused to change the scheduler state: %s"
+msgstr "守护进程拒绝更改调度器状态：%s"
+
+msgid "The daemon refused to change the temperature management state: %s"
+msgstr "守护进程拒绝更改温度管理状态：%s"
+
+msgid "The daemon rejected the scheduler settings: %s"
+msgstr "守护进程拒绝了调度设置：%s"
+
+msgid "The daemon rejected the temperature settings: %s"
+msgstr "守护进程拒绝了温度设置：%s"
+
+msgid "The daemon released CPU scaling and restored the kernel settings."
+msgstr "守护进程已释放 CPU 调速并恢复了内核设置。"
+
+msgid "The daemon stopped applying the temperature curves, so the kernel throttles on its own again."
+msgstr "守护进程已停止应用温度曲线，内核重新按自身阈值调速。"
+
+msgid "The daemon took over CPU scaling."
+msgstr "守护进程已接管 CPU 调速。"
+
+msgid "The daemon validates and clamps these values. Anything outside the supported range is rejected here before it is sent."
+msgstr "守护进程会校验并钳制这些数值。超出支持范围的值会在发送前被这里拦截。"
+
+msgid "The down-hold time must be a whole number of milliseconds."
+msgstr "降档保持时间必须是整数毫秒。"
+
+msgid "The down-hold time must be between 0 and 60000 ms."
+msgstr "降档保持时间必须在 0 到 60000 ms 之间。"
+
+msgid "The emergency threshold must be between 40 and 120 °C."
+msgstr "紧急阈值必须在 40 到 120 °C 之间。"
+
+msgid "The emergency threshold must stay below the kernel critical trip temperature of %d °C."
+msgstr "紧急阈值必须低于内核 critical 阈值温度 %d °C。"
+
+msgid "The hysteresis must be between 0 and 10 °C."
+msgstr "回差必须在 0 到 10 °C 之间。"
+
+msgid "The idle utilization must be a whole number of percent."
+msgstr "空闲利用率必须是整数百分比。"
+
+msgid "The idle utilization must be between 1 and %d %, which is 5 points below the target utilization."
+msgstr "空闲利用率必须在 1 到 %d % 之间，即比目标利用率低 5 个百分点。"
+
+msgid "The kernel does not let this device change the CPU governor, so the daemon cannot take over CPU scaling."
+msgstr "内核不允许此设备更改 CPU 调速器，因此守护进程无法接管 CPU 调速。"
+
+msgid "The kernel does not let this device set CPU speeds from userspace, so the daemon cannot take over CPU scaling."
+msgstr "内核不允许此设备从用户态设置 CPU 频率，因此守护进程无法接管 CPU 调速。"
+
+msgid "The kernel passive threshold must be a whole number of °C, zero or greater."
+msgstr "内核被动阈值必须是整数摄氏度，且不小于 0。"
+
+msgid "The load smoothing factor must be a number."
+msgstr "负载平滑系数必须是数字。"
+
+msgid "The load smoothing factor must be between 0.01 and 1."
+msgstr "负载平滑系数必须在 0.01 到 1 之间。"
+
+msgid "The maximum frequency must be a whole number of kHz, zero or greater."
+msgstr "最高频率必须是整数 kHz，且不小于 0。"
+
+msgid "The maximum frequency on battery must be a whole number of kHz, zero or greater."
+msgstr "电池供电时最高频率必须是整数 kHz，且不小于 0。"
+
+msgid "The maximum number of online cores must be a whole number."
+msgstr "最多在线核心数必须是整数。"
+
+msgid "The maximum number of online cores must be between 0 and %d, where 0 means all cores."
+msgstr "最多在线核心数必须在 0 到 %d 之间，0 表示全部核心。"
+
+msgid "The minimum frequency must be a whole number of kHz, zero or greater."
+msgstr "最低频率必须是整数 kHz，且不小于 0。"
+
+msgid "The minimum frequency must not be higher than the maximum frequency."
+msgstr "最低频率不得高于最高频率。"
+
+msgid "The minimum number of online cores must be a whole number."
+msgstr "最少在线核心数必须是整数。"
+
+msgid "The minimum number of online cores must be at least 1."
+msgstr "最少在线核心数至少为 1。"
+
+msgid "The minimum number of online cores must be between 1 and %d."
+msgstr "最少在线核心数必须在 1 到 %d 之间。"
+
+msgid "The minimum number of online cores must not be higher than the maximum."
+msgstr "最少在线核心数不得高于最多在线核心数。"
+
+msgid "The prediction horizon must be a whole number of milliseconds."
+msgstr "预测视野必须是整数毫秒。"
+
+msgid "The prediction horizon must be between 0 and 5000 ms."
+msgstr "预测视野必须在 0 到 5000 ms 之间。"
+
+msgid "The sampling interval must be a whole number of milliseconds."
+msgstr "采样间隔必须是整数毫秒。"
+
+msgid "The sampling interval must be between 200 and 5000 ms."
+msgstr "采样间隔必须在 200 到 5000 ms 之间。"
+
+msgid "The sampling interval must be between 50 and 1000 ms."
+msgstr "采样间隔必须在 50 到 1000 ms 之间。"
+
+msgid "The scheduler settings were saved. Some values may have been adjusted by the daemon."
+msgstr "调度设置已保存。部分数值可能已被守护进程调整。"
+
+msgid "The spike threshold must be a whole number of percentage points."
+msgstr "突增阈值必须是整数百分点。"
+
+msgid "The spike threshold must be between 0 and 100 percentage points."
+msgstr "突增阈值必须在 0 到 100 个百分点之间。"
+
+msgid "The target utilization must be a whole number of percent."
+msgstr "目标利用率必须是整数百分比。"
+
+msgid "The target utilization must be between 30 and 95 %."
+msgstr "目标利用率必须在 30 到 95 % 之间。"
+
+msgid "The temperature settings were saved. Some values may have been adjusted by the daemon."
+msgstr "温度设置已保存。部分数值可能已被守护进程调整。"
+
+msgid "The trend smoothing factor must be a number."
+msgstr "趋势平滑系数必须是数字。"
+
+msgid "The trend smoothing factor must be between 0.01 and 1."
+msgstr "趋势平滑系数必须在 0.01 到 1 之间。"
+
+msgid "The userspace governor is not available on this device, so the daemon cannot take over CPU scaling."
+msgstr "此设备没有 userspace 调速器，因此守护进程无法接管 CPU 调速。"
+
+msgid "The voltage table must look like 1000000000:1150000;2000000000:1250000, each item a positive integer frequency in Hz and a positive integer voltage in microvolts, separated by semicolons."
+msgstr "电压表形如 1000000000:1150000;2000000000:1250000，每一项是一个正整数频率（Hz）与一个正整数电压（微伏），以分号分隔。"
+
+msgid "Thermal Capabilities"
+msgstr "温度能力"
+
+msgid "Thermal Management"
+msgstr "温度管理"
+
+msgid "Thermal core limit"
+msgstr "热限制核心上限"
+
+msgid "Thermal frequency limit"
+msgstr "热限制频率上限"
+
+msgid "Thermal limit (frequency / cores)"
+msgstr "热限制（频率 / 核心）"
+
+msgid "Thermal zones"
+msgstr "温度区域"
+
+msgid "This device cannot write trip temperatures, so Raise has no effect and the daemon keeps the kernel throttling."
+msgstr "此设备无法写入温度阈值，因此 Raise 不会生效，守护进程会保留内核节流。"
+
+msgid "This device has no usable CPU frequency domain, so the daemon cannot take over CPU scaling."
+msgstr "此设备没有可用的 CPU 频率域，因此守护进程无法接管 CPU 调速。"
+
+msgid "Tick count"
+msgstr "循环计数"
+
+msgid "Trend smoothing factor (trendBeta)"
+msgstr "趋势平滑系数（trendBeta）"
+
+msgid "Voltage table (optional)"
+msgstr "电压表（可选）"
+
+msgid "When enabled the daemon limits the frequency and the number of online cores by the curves below; when disabled the kernel throttles on its own again. The critical trip temperature of the kernel is never modified."
+msgstr "启用后，守护进程按下面的曲线限制频率与在线核心数；关闭后由内核自己按原有阈值调速。内核的 critical 阈值温度永不被修改。"
+
+msgid "When enabled the daemon takes over the kernel governor, the frequency limits, core hotplugging and the passive temperature threshold. Turning it off restores the previous settings."
+msgstr "启用后，守护进程会接管内核调速器、频率上下限、核心热插拔与被动温度阈值；关闭后恢复原有设置。"
+
+msgid "Zero means all present cores may stay online."
+msgstr "0 表示所有已存在的核心都可保持在线。"
+
+msgid "Zero means the limit is not applied while running on battery."
+msgstr "0 表示电池供电时不施加该限制。"
+
+msgid "Zero uses the highest frequency the device supports."
+msgstr "0 表示使用设备支持的最高频率。"
+
+msgid "Zero uses the lowest frequency the device supports."
+msgstr "0 表示使用设备支持的最低频率。"
+
+msgid "not available"
+msgstr "不可用"
+
+msgid "not raised"
+msgstr "未提高"
+
+msgid "raised"
+msgstr "已提高"
+
+msgid "the efficiency knee of this device"
+msgstr "此设备的能效拐点"
+
+msgid "unlimited"
+msgstr "不限制"
